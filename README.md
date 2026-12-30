@@ -47,6 +47,8 @@ During the research project, my computer died. Meaning all my annoted datasets f
 
 # Programs
 
+[Scrublet](https://pypi.org/project/scrublet/)
+
 [Scanpy](https://pypi.org/project/scanpy/)
 
 [Celltypist](https://www.celltypist.org/)
