@@ -42,7 +42,7 @@ During the research project, my computer died. Meaning all my annoted datasets f
 
 [Redownloading Packages and Creating New Python Environment](https://github.com/Katherine-Brown-8000/AER/blob/main/AER_Rec_1%20(1).ipynb)
 
-[Dataset reconstruction and QC](https://github.com/Katherine-Brown-8000/AER/blob/main/AER_Rec_2%20(2).ipynb)
+[Dataset Reconstruction and QC](https://github.com/Katherine-Brown-8000/AER/blob/main/AER_Rec_2%20(2).ipynb)
 
 
 # Programs
