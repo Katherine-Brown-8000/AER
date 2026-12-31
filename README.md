@@ -23,9 +23,9 @@ cRNA-Seq, CITE-Seq and ChIP-SeqA_database:
 
 # Codebooks:
 ### Notes on Reconstruction:
-During the research project, my computer died. Meaning all my annoted datasets from the pre-reconstruction where lost. Therefore the research essential had to be restarted, starting with redownloading the Anthroscelrosis dataset on my labtop. The pre-reconstruction codebooks are present archiving purposes. The Post Reconstruction is the code and datasets that all conclusion of the project and manuscript will be derived from.
+During the research project, my computer died. Meaning all my annoted datasets from the pre-reconstruction where lost. Therefore the research essential had to be restarted, beginning with redownloading the Anthroscelrosis dataset on my labtop. The pre-reconstruction codebooks are present for archiving purposes. The Post Reconstruction is the code and datasets that all conclusion of the project and manuscript will be derived from.
 
-## Pre-reconstruction Code Books:
+## Pre Reconstruction Code Books:
 
 [First File Extraction Attempt](https://github.com/Katherine-Brown-8000/AER/blob/main/AER_1.ipynb)
 
