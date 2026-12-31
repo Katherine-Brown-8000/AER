@@ -23,7 +23,7 @@ cRNA-Seq, CITE-Seq and ChIP-SeqA_database:
 
 # Codebooks:
 ### Notes on Reconstruction:
-During the research project, my computer died. Meaning all my annoted datasets from the pre-reconstruction where lost. Therefore the research essential had to be restarted, starting with redownloading the Anthroscelrosis dataset on my labtop. The ubove code books are more there for archiving purposes. What follows is the code and datasets used in the project.
+During the research project, my computer died. Meaning all my annoted datasets from the pre-reconstruction where lost. Therefore the research essential had to be restarted, starting with redownloading the Anthroscelrosis dataset on my labtop. The pre-reconstruction codebooks are present archiving purposes. The Post Reconstruction is the code and datasets that all conclusion of the project and manuscript will be derived from.
 
 ## Pre-reconstruction Code Books:
 
